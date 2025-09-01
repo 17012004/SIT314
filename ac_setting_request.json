@@ -1,0 +1,9 @@
+{
+    "device_id": "ac_555",
+    "action": "set_temperature",
+    "target_temperature_celsius": 22,
+    "mode": "cool",
+    "fan_speed": "medium",
+    "user_id": "user_567",
+    "timestamp": "2025-09-01T12:36:00Z"
+}

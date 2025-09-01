@@ -1,0 +1,11 @@
+{
+    "person_id": "user_567",
+    "name": "Vansh Kumar",
+    "location": {
+        "latitude": -37.9145,
+        "longitude": 145.1327
+    },
+    "activity": "walking",
+    "accuracy_meters": 5,
+    "timestamp": "2025-09-01T12:32:00Z"
+}

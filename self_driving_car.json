@@ -1,0 +1,12 @@
+{
+    "car_id": "auto_1234",
+    "status": "active",
+    "speed_kmh": 55,
+    "battery_level": 82,
+    "location": {
+        "latitude": -37.8136,
+        "longitude": 144.9631
+    },
+    "mode": "autonomous",
+    "timestamp": "2025-09-01T12:31:00Z"
+}

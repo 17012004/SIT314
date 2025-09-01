@@ -1,0 +1,8 @@
+{
+    "device_id": "tv_789",
+    "action": "change_channel",
+    "channel_requested": "HBO",
+    "current_volume": 15,
+    "user_id": "remote_user_22",
+    "timestamp": "2025-09-01T12:35:00Z"
+}

@@ -1,0 +1,8 @@
+{
+    "sensor_id": "temp_001",
+    "type": "temperature",
+    "location": "Room A, Building 1",
+    "unit": "Celsius",
+    "value": 23.5,
+    "timestamp": "2025-09-01T12:30:00Z"
+}
